@@ -1,12 +1,12 @@
-# JYJ Jung (`@907jyj-jung`)
+# JYJ Jung (`@injaej`)
 
 > Open-source engineering lab focused on binary reverse engineering, CEGIS formal equivalence verification, AST-level multi-model synthesis, and local-first AI agent infrastructure.
 
 ## Flagship Repositories
 
-- [binoracle](https://github.com/907jyj-jung/binoracle): Zero-dependency binary reverse engineering engine & CEGIS differential equivalence prover (WASM 1.0 decoder, symbolic lifter, PE/ELF Shannon entropy, 1,000-vector V8 oracle, Workbench UI, MCP). Docs: https://907jyj-jung.github.io/binoracle/
-- [patchsynth](https://github.com/907jyj-jung/patchsynth): AST-level multi-branch semantic synthesizer & evolutionary merger for competing Claude, Gemini, GPT, and Grok branches. Docs: https://907jyj-jung.github.io/patchsynth/
-- [repogeo](https://github.com/907jyj-jung/repogeo): GitHub Generative Engine Optimization (GEO) auditor, Okapi BM25 RAG chunk simulator, and `llms.txt` / `AGENTS.md` / Schema.org JSON-LD compiler. Docs: https://907jyj-jung.github.io/repogeo/
-- [vm-intern](https://github.com/907jyj-jung/vm-intern): Supervised isolated worker MCP server delegating edits & test loops to local/small models inside Git worktree or Docker sandboxes. Docs: https://907jyj-jung.github.io/vm-intern/
-- [wirefork](https://github.com/907jyj-jung/wirefork): 4-way LLM wire-protocol translator, redacted SSE tape recorder, mid-session model forking & offline CI replay proxy. Docs: https://907jyj-jung.github.io/wirefork/
-- [with-grok-builder](https://github.com/907jyj-jung/with-grok-builder): Human-in-the-loop voice-to-bot agent studio powered by xAI Grok & Voice STT.
+- [binoracle](https://github.com/injaej/binoracle): Zero-dependency binary reverse engineering engine & CEGIS differential equivalence prover (WASM 1.0 decoder, symbolic lifter, PE/ELF Shannon entropy, 1,000-vector V8 oracle, Workbench UI, MCP). Docs: https://injaej.github.io/binoracle/
+- [patchsynth](https://github.com/injaej/patchsynth): AST-level multi-branch semantic synthesizer & evolutionary merger for competing Claude, Gemini, GPT, and Grok branches. Docs: https://injaej.github.io/patchsynth/
+- [repogeo](https://github.com/injaej/repogeo): GitHub Generative Engine Optimization (GEO) auditor, Okapi BM25 RAG chunk simulator, and `llms.txt` / `AGENTS.md` / Schema.org JSON-LD compiler. Docs: https://injaej.github.io/repogeo/
+- [vm-intern](https://github.com/injaej/vm-intern): Supervised isolated worker MCP server delegating edits & test loops to local/small models inside Git worktree or Docker sandboxes. Docs: https://injaej.github.io/vm-intern/
+- [wirefork](https://github.com/injaej/wirefork): 4-way LLM wire-protocol translator, redacted SSE tape recorder, mid-session model forking & offline CI replay proxy. Docs: https://injaej.github.io/wirefork/
+- [with-grok-builder](https://github.com/injaej/with-grok-builder): Human-in-the-loop voice-to-bot agent studio powered by xAI Grok & Voice STT.

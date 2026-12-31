@@ -1,5 +1,5 @@
-# 907jyj-jung.github.io
+# injaej.github.io
 
-Personal open-source engineering hub for **JYJ Jung (`@907jyj-jung`)**.
+Personal open-source engineering hub for **JYJ Jung (`@injaej`)**.
 
 Live site: https://injaej.github.io/
